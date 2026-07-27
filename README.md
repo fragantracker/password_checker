@@ -1,7 +1,7 @@
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/09ded68f-6b35-47d4-b6fa-7ed2c4f85eeb" />
 
 
-```markdown
+
 # SecurePass - Password Strength Checker
 
 A lightweight, terminal-based Python utility that evaluates the strength of a password in real-time. It analyses the input against standard security rules and provides colour-coded feedback alongside actionable suggestions for improvement.
@@ -23,7 +23,7 @@ A lightweight, terminal-based Python utility that evaluates the strength of a pa
 ├── README.md
 └── password_checker.py
 
-```
+
 
 ## Installation & Usage
 
